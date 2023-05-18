@@ -3,3 +3,4 @@
 ## Features
 - Installing apps easily
 - tweak the OS to your needs
+- debugging (beta)
